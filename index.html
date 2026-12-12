@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>gemcodex｜股票研究模型與投資監察總入口</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #656d76;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --accent-soft: rgba(9, 105, 218, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --card: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --accent-soft: rgba(88, 166, 255, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      font-size: 1.65rem;
+      margin: 0 0 6px;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    section {
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    a.card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    a.card:hover, a.card:focus-visible {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      outline: none;
+    }
+    .card-title {
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>gemcodex · 股票研究模型與投資監察總入口</h1>
+      <p class="subtitle">港股／環球資源股估值模型、港交所主板回購監察與互動研究平台</p>
+    </header>
+
+    <section>
+      <h2>一、核心總控台與監察 App</h2>
+      <div class="grid">
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/" target="_blank" rel="noopener">
+          <div class="card-title">股票研究模型總控台</div>
+          <div class="card-desc">全板塊 27 隻覆蓋股票即時股價、A+H 實算市值矩陣與分板塊估值模型</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/hkex-buyback-monitor/" target="_blank" rel="noopener">
+          <div class="card-title">港股回購監察 App &amp; PWA</div>
+          <div class="card-desc">港交所主板每日回購監察、即時市值佔比分析與 Excel 匯出</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/hkex-buyback-excel/" target="_blank" rel="noopener">
+          <div class="card-title">港股回購監察 Excel 線上版</div>
+          <div class="card-desc">港交所主板 6 分頁繁體中文回購報表線上預覽</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/aurum-hk/" target="_blank" rel="noopener">
+          <div class="card-title">香港金礦股研究平台（Aurum HK）</div>
+          <div class="card-desc">香港上市金礦股專題研究與估值追蹤</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/oil-research/" target="_blank" rel="noopener">
+          <div class="card-title">石油與天然氣獨立研究模型</div>
+          <div class="card-desc">石油與天然氣公司估值與盈利研究模型（即時股價與市值更新）</div>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>二、石油與天然氣板塊（stock-research-models）</h2>
+      <div class="grid">
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/oil/index.html" target="_blank" rel="noopener">
+          <div class="card-title">中海油 Research v34（00883.HK）</div>
+          <div class="card-desc">中海油核心估值與現金流拆解模型</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/oil/earnings-lab.html" target="_blank" rel="noopener">
+          <div class="card-title">六大油企盈利預測引擎</div>
+          <div class="card-desc">統一 IFRS 口徑與布蘭特油價敏感度測試</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/oil/petrochina/index.html" target="_blank" rel="noopener">
+          <div class="card-title">中國石油敏感度（00857.HK）</div>
+          <div class="card-desc">中石油各業務板塊盈利與油價敏感度分析</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/oil/brent85.html" target="_blank" rel="noopener">
+          <div class="card-title">Brent 85 美元情景估值</div>
+          <div class="card-desc">布蘭特 85 美元基準下油企盈利與回報測算</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/oil/oxy-2025.html" target="_blank" rel="noopener">
+          <div class="card-title">OXY 頁岩油研究</div>
+          <div class="card-desc">西方石油（OXY）資產與自由現金流研究</div>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>三、黃金、礦業與煤炭板塊</h2>
+      <div class="grid">
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/gold/index.html" target="_blank" rel="noopener">
+          <div class="card-title">金礦股研究室 v2（02259.HK）</div>
+          <div class="card-desc">紫金黃金國際及港股金礦同業對比模型</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/mining/zijin-2899.html" target="_blank" rel="noopener">
+          <div class="card-title">紫金礦業（02899.HK）</div>
+          <div class="card-desc">紫金礦業銅金產量、A+H 市值與盈利模型</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/coal/index.html" target="_blank" rel="noopener">
+          <div class="card-title">香港煤炭股 18 季互動模型</div>
+          <div class="card-desc">神華（01088）、兗礦（01171）、中煤（01898）IFRS 數據</div>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>四、航運、半導體與港股價值池</h2>
+      <div class="grid">
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/shipping/index.html" target="_blank" rel="noopener">
+          <div class="card-title">中遠海控（01919.HK）與集運同業</div>
+          <div class="card-desc">集裝箱航運週期盈利與淨現金分析</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/shipping/cosco-energy-1138.html" target="_blank" rel="noopener">
+          <div class="card-title">中遠海能（01138.HK）VLCC 回測</div>
+          <div class="card-desc">油運 VLCC 運價與盈利彈性測算</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/value/semiconductor.html" target="_blank" rel="noopener">
+          <div class="card-title">三星 &amp; SK 海力士 2027 HBM 估值</div>
+          <div class="card-desc">記憶體與 HBM 情景估值模型</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/value/net-cash-pb.html" target="_blank" rel="noopener">
+          <div class="card-title">嚴格淨現金與 PB 低於 1 價值池</div>
+          <div class="card-desc">港股主板深度折讓與嚴格淨現金篩選</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/value/hsi-core-three.html" target="_blank" rel="noopener">
+          <div class="card-title">高息核心三股（00941 · 00883 · 00288）</div>
+          <div class="card-desc">中移動、中海油、萬洲國際核心高息組合</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/value/hsi-high-dividend.html" target="_blank" rel="noopener">
+          <div class="card-title">恆指高息折讓篩選</div>
+          <div class="card-desc">恒生指數高派息與低估值標的對比</div>
+        </a>
+        <a class="card" href="https://gemcodex.github.io/stock-research-models/value/wh-group-0288.html" target="_blank" rel="noopener">
+          <div class="card-title">萬洲國際（00288.HK）</div>
+          <div class="card-desc">萬洲國際分部估值與派息現金流模型</div>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <span>GitHub 主頁：<a href="https://github.com/gemcodex" target="_blank" rel="noopener">github.com/gemcodex</a></span>
+    </footer>
+  </main>
+</body>
+</html>
