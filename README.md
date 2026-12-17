@@ -10,6 +10,7 @@
 | --- | --- | --- | --- |
 | **股票研究模型總控台** | [開啟總控台](https://gemcodex.github.io/stock-research-models/) | [`stock-research-models`](https://github.com/gemcodex/stock-research-models) | 全板塊 27 隻覆蓋股票即時股價、A+H 實算市值矩陣、分板塊估值模型與 Excel 底稿 |
 | **港股回購監察 App & PWA** | [開啟 PWA](https://gemcodex.github.io/hkex-buyback-monitor/) | [`hkex-buyback-monitor`](https://github.com/gemcodex/hkex-buyback-monitor) | 港交所主板每日回購監察、即時市值佔比分析與 6 分頁中文 Excel 匯出 |
+| **港股六大解禁半新股深度監控系統** | [開啟戰情室](https://gemcodex.github.io/hkex-unlock-monitor/) | [`hkex-unlock-monitor`](https://github.com/gemcodex/hkex-unlock-monitor) | 2026-12-30 至 2027-01-08 六大解禁股沽空池（IBKR／PB／認沽輪）、CCASS、觸發引擎、Pre-IPO 成本階梯與 4 分頁活公式 Excel |
 
 ### 股票研究分板塊直達入口（`stock-research-models`）
 
